@@ -1,6 +1,6 @@
 ---
 title: Houlin(Melody) Chen
-role: Graduate Student
+role: Data Scientist
 # avatar_filename: img_6412.jpeg
 # bio: My research interests include GOOSEGOOSEDUCK.
 interests:
@@ -10,7 +10,7 @@ interests:
 social:
   - icon: envelope
     icon_pack: fas
-    link: mailto:houlin.chen@mail.utoronto.ca
+    link: mailto:hc2273@cornell.edu
   - icon: linkedin
     icon_pack: fab
     link: https://www.linkedin.com/in/houlinchen/
@@ -24,8 +24,8 @@ social:
     icon_pack: ai
     link: uploads/CV.pdf
 organizations:
-  - name: Cornell University
-    url: https://www.cornell.edu/
+  - name: WorkMagic
+    url: https://www.workmagic.io/
 education:
   courses: HB.S. in Mathematics and Statistics
   institution: University of Toronto
