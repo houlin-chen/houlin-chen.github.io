@@ -22,7 +22,7 @@ social:
     link: https://orcid.org/0009-0002-2611-9387
   - icon: cv
     icon_pack: ai
-    link: https://houlin.info/uploads/CV.pdf
+    link: uploads/CV.pdf
 organizations:
   - name: Cornell University
     url: https://www.cornell.edu/
