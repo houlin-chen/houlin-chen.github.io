@@ -28,7 +28,7 @@ sections:
       title: 
       subtitle: ''
       text: |-
-        Greetings! I am currently a graduate student at [Cornell University](https://www.cornell.edu/) in the [Department of Statistics and Data Science](https://stat.cornell.edu/). I graduated in 2024 with an Honours B.S. degree in the [Faculty of Arts and Science](https://www.artsci.utoronto.ca/) at [University of Toronto](https://www.utoronto.ca/), Toronto, ON, Canada. During my undergraduate studies, I was a visiting student at [Renmin University of China](https://www.ruc.edu.cn/en) and [Nankai University](https://en.nankai.edu.cn/) in Summer 2021. I have engaged in multiple projects including Bayesian estimation for distributional differences, multiple linear regression for multivariate data analysis, and Monte Carlo approximations. My research interests continue to focus on Applied Statistics, Environmental Science, Data Analysis, and Machine Learning.
+        Greetings! I am a Data Scientist at [WorkMagic](https://www.workmagic.io/), where I work on marketing measurement, including geo lift test design, incrementality, and attribution. I received my MPS in Applied Statistics from [Cornell University](https://www.cornell.edu/) in 2025 and my Honours B.S. from the [Faculty of Arts and Science](https://www.artsci.utoronto.ca/) at [University of Toronto](https://www.utoronto.ca/) in 2024. During my undergraduate studies, I was a visiting student at [Renmin University of China](https://www.ruc.edu.cn/en) and [Nankai University](https://en.nankai.edu.cn/) in Summer 2021. My interests focus on Applied Statistics, Causal Inference, Data Analysis, and Machine Learning.
         {style="text-align: justify;"}
   - block: experience
     id: education
@@ -49,7 +49,7 @@ sections:
           company_logo: cornell
           location: Ithaca, New York, USA
           date_start: '2024-08-26'
-          date_end: ''
+          date_end: '2025-05-25'
         - title: Honours Bachelor of Science
           company: University of Toronto
           company_url: https://www.utoronto.ca/
@@ -91,13 +91,21 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: Data Scientist
+          company: WorkMagic
+          company_url: https://www.workmagic.io/
+          date_start: '2025-08-15'
+          date_end: ''
+          description: |2-
+              * Designing and analyzing geo lift tests to measure the incrementality of marketing channels.
+              * Developing methodology and tooling for marketing measurement and attribution.
         - title: Research Assistant
           company: University of Toronto
           company_url: https://www.utoronto.ca/
           company_logo: uoft
           location: Toronto, Ontario, Canada
           date_start: '2024-01-01'
-          date_end: ''
+          date_end: '2024-08-15'
           description: |2-
               * Data analysis, modeling, and quantification in environmental-related projects.
         - title: Marketing Data Analyst
@@ -161,7 +169,7 @@ sections:
         - name: Machine Learning
           icon: head-side-virus
           icon_pack: fas
-        - name: Acedemic Writing
+        - name: Academic Writing
           icon: book
           icon_pack: fas
   - block: contact
