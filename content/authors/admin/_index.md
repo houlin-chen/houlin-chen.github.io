@@ -38,4 +38,4 @@ highlight_name: true
 first_name: Houlin
 ---
 👋 Hi, there! Welcome to my personal website : )
-{style="font-size: 1.2rem; background: #00B050; -webkit-background-clip: text; -webkit-text-fill-color: transparent;"}
+{style="font-size: 1.2rem; color: #FFFFFF;"}
