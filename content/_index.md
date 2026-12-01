@@ -28,7 +28,7 @@ sections:
       title: 
       subtitle: ''
       text: |-
-        Greetings! I am a Data Scientist at [WorkMagic](https://www.workmagic.io/), where I work on marketing measurement, including geo lift test design, incrementality, and attribution. I received my MPS in Applied Statistics from [Cornell University](https://www.cornell.edu/) in 2025 and my Honours B.S. from the [Faculty of Arts and Science](https://www.artsci.utoronto.ca/) at [University of Toronto](https://www.utoronto.ca/) in 2024. During my undergraduate studies, I was a visiting student at [Renmin University of China](https://www.ruc.edu.cn/en) and [Nankai University](https://en.nankai.edu.cn/) in Summer 2021. My interests focus on Applied Statistics, Causal Inference, Data Analysis, and Machine Learning.
+        Greetings! I received my MPS in Applied Statistics from [Cornell University](https://www.cornell.edu/) in 2025 and my Honours B.S. from the [Faculty of Arts and Science](https://www.artsci.utoronto.ca/) at [University of Toronto](https://www.utoronto.ca/) in 2024. During my undergraduate studies, I was a visiting student at [Renmin University of China](https://www.ruc.edu.cn/en) and [Nankai University](https://en.nankai.edu.cn/) in Summer 2021. I have engaged in multiple projects including Bayesian estimation for distributional differences, multiple linear regression for multivariate data analysis, and Monte Carlo approximations. I am currently a Data Scientist at [WorkMagic](https://www.workmagic.io/), where I work on causal inference for marketing measurement. My research interests focus on Applied Statistics, Causal Inference, Environmental Science, Data Analysis, and Machine Learning.
         {style="text-align: justify;"}
   - block: experience
     id: education
