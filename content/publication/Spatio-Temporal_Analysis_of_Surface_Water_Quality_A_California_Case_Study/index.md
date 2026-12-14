@@ -3,16 +3,16 @@ abstract: Surface water quality has a direct impact on public health, ecosystems
 url_pdf: null
 title: "🆕 Spatio-Temporal Analysis of Surface Water Quality: A California Case Study"
 publication_types:
-  - "3"
+  - "1"
 authors:
   - admin
   - Meredith Franklin
 doi: ""
-publication: _arXiv_
+publication: _2024 IEEE International Geoscience and Remote Sensing Symposium (IGARSS)_
 tags: []
 image:
   filename: Station.png
-date: 2023-12-26T00:00:00.000Z
+date: 2024-07-07T00:00:00.000Z
 #links:
 #  - name: DOI
 #    url: https://arxiv.org/abs/2311.12736
